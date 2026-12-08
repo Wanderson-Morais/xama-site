@@ -17,3 +17,4 @@ e acesse http://localhost:8000.
 ## Publicar
 
 Funciona direto no GitHub Pages: Settings → Pages → Deploy from a branch → `main` / raiz.
+ 
